@@ -17,7 +17,7 @@ You can use this code by 3 steps.
     
     4)projects (which have .ipynb files)
     
-    So, if you need the files and you can prove you are related to our Synaptic Brain Dysfunctions Lab in KAIST, you could get the data from me(altairlight@kaist.ac.kr) or from Ms.WooHyeon Kim.
+    So, if you need the files and you can prove you are related to our Synaptic Brain Dysfunctions Lab in KAIST, you could get the data from me(altairlight@kaist.ac.kr) or from Ms.WooHyun Kim.
 
 3. Now, you can follow my manual in deeplabcut/Desktop_Files/Deeplabcut Guide and enjoy your projects!
 

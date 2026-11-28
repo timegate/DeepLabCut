@@ -1,6 +1,7 @@
 # Deeplabcut_KAIST
 Changed DeepLabCut for Synaptic Brain Dysfunctions Lab in KAIST, South Korea.
 
+[Published DeepLabCut tracking example (Figure 1B)](https://elifesciences.org/articles/74998/figures#fig1)
 
 DeepLabCut 1.0.0 + fixed & added codes ---> Merged to DeepLabCut 2.0.4(latest version based on 2019.02.10)
 
@@ -13,7 +14,7 @@ For this step, you may follow my manual "시작하기.txt" in deeplabcut/Desktop
 
 2. Please copy the DeepLabCut/deeplabcut/ folder to anaconda3\\(your new environment)\Lib\site-packages(you should overwrite the deeplabcut folder from above step while your copying! 위에서 만든 deeplabcut 폴더를 덮어쓰세요!)
 
-3. Next, you should copy some files of Desktop_Files to your desktop. For analyzing linear chamber tests, you may need to download these files.
+3. Copy the files you need from `deeplabcut/Desktop_Files` to your desktop. Set the video paths in the project configuration to use your own videos.
 
     1)Deeplabcut Guide
 
@@ -22,8 +23,6 @@ For this step, you may follow my manual "시작하기.txt" in deeplabcut/Desktop
     3)LinearChamber2-KAIST-2019-01-07
     
     4)projects (which have .ipynb files)
-    
-    If you need the video files and you can prove you are related to the Synaptic Brain Dysfunctions Lab in KAIST, you could get the data from me(timegate@kaist.ac.kr) or from Ms.WooHyun Kim.
 
 Now you can follow my manuals in deeplabcut/Desktop_Files/Deeplabcut Guide and enjoy your projects!
 

@@ -1,29 +1,31 @@
-# Deeplabcut_KAIST
-Changed DeepLabCut for Synaptic Brain Dysfunctions Lab in KAIST, South Korea.
+# DeepLabCut for KAIST
 
-[Published DeepLabCut tracking example (Figure 1B)](https://elifesciences.org/articles/74998/figures#fig1)
+Adapted from [DeepLabCut](https://github.com/DeepLabCut/DeepLabCut) for the Synaptic Brain Dysfunctions Lab at KAIST, South Korea.
 
-DeepLabCut 1.0.0 + fixed & added codes ---> Merged to DeepLabCut 2.0.4(latest version based on 2019.02.10)
+The fork began as an adaptation of DeepLabCut 1.0 and was later updated for the 2.0 series. The package here reports version `2.0.3` and builds on [upstream commit `195c32e`](https://github.com/DeepLabCut/DeepLabCut/commit/195c32e3aa05fce46c57639e238ab3525682ccb8).
 
-Forked from commit https://github.com/altairlight/DeepLabCut/commit/195c32e3aa05fce46c57639e238ab3525682ccb8 and some of it's codes have been fixed(optimized GUI mainframe & train parameters for our lab videos, project configuration files, labeling restart function(by down arrow key), memory clear, cpp codes to remove mis-generated/unused files, and Korean manuals! https://github.com/altairlight/DeepLabCut/tree/master/deeplabcut/Desktop_Files/Deeplabcut%20Guide)
+[View the published tracking example (Figure 1B)](https://elifesciences.org/articles/74998/figures#fig1)
 
-You can use this code after 3 steps.
+## What this fork adds
 
-1. Install original all deeplabcut package from https://github.com/AlexEMG/DeepLabCut to your new anaconda environment.
-For this step, you may follow my manual "시작하기.txt" in deeplabcut/Desktop_Files/Deeplabcut Guide
+- Labeling and refinement changes for linear-chamber recordings, including a **Down Arrow** shortcut to restart labeling.
+- Adjusted training settings and memory handling for the lab's recordings.
+- Project configurations, example notebooks, Korean guides, and C++ utilities for cleaning up generated files.
 
-2. Please copy the DeepLabCut/deeplabcut/ folder to anaconda3\\(your new environment)\Lib\site-packages(you should overwrite the deeplabcut folder from above step while your copying! 위에서 만든 deeplabcut 폴더를 덮어쓰세요!)
+## Windows setup
 
-3. Copy the files you need from `deeplabcut/Desktop_Files` to your desktop. Set the video paths in the project configuration to use your own videos.
+1. Install the original DeepLabCut package in a dedicated Anaconda environment. Follow the [Korean setup guide](deeplabcut/Desktop_Files/Deeplabcut%20Guide/시작하기.txt) for this version.
+2. Copy this fork's `deeplabcut/` folder into `Lib/site-packages/` in that environment, replacing the installed `deeplabcut/` folder.
+3. Copy the files you need from [`Desktop_Files`](deeplabcut/Desktop_Files) to your desktop. Set the video paths in the project configuration to point to your own recordings.
 
-    1)Deeplabcut Guide
+## Guides and examples
 
-    2)LinearChamber-KAIST-2018-11-19
-    
-    3)LinearChamber2-KAIST-2019-01-07
-    
-    4)projects (which have .ipynb files)
+- [Korean guides](deeplabcut/Desktop_Files/Deeplabcut%20Guide) for setup, training, and analysis
+- [LinearChamber](deeplabcut/Desktop_Files/LinearChamber-KAIST-2018-11-19) and [LinearChamber2](deeplabcut/Desktop_Files/LinearChamber2-KAIST-2019-01-07) project configurations
+- [Jupyter notebooks](deeplabcut/Desktop_Files/projects), including a demo for your own data
 
-Now you can follow my manuals in deeplabcut/Desktop_Files/Deeplabcut Guide and enjoy your projects!
+## Contact
 
-Also please contact to timegate@kaist.ac.kr if you got stuck on some problems. Thanks!
+For questions about this fork, email [timegate@kaist.ac.kr](mailto:timegate@kaist.ac.kr).
+
+See [LICENSE](LICENSE) for the software license.

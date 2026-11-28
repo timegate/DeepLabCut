@@ -21,6 +21,7 @@ The fork began as an adaptation of DeepLabCut 1.0 and was later updated for the 
 ## Guides and examples
 
 - [Korean guides](deeplabcut/Desktop_Files/Deeplabcut%20Guide) for setup, training, and analysis
+- [DeepLabCut workflow diagram (Figure 2)](https://static1.squarespace.com/static/57f6d51c9f74566f55ecf271/t/5eab5ff7999bf94756b27481/1588289532243/NathMathis2019.pdf#page=3)
 - [LinearChamber](deeplabcut/Desktop_Files/LinearChamber-KAIST-2018-11-19) and [LinearChamber2](deeplabcut/Desktop_Files/LinearChamber2-KAIST-2019-01-07) project configurations
 - [Jupyter notebooks](deeplabcut/Desktop_Files/projects), including a demo for your own data
 
